@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://mohamed8479.github.io/personalportfolio-web/sitemap.xml
